@@ -83,6 +83,7 @@ FROM reviews r
 JOIN users u ON r.user_id = u.id
 WHERE r.product_id = 1;  -- Replace with the product ID you're interested in
 
+
 -- 6. Find Most Expensive Products in Each Category
 SELECT c.name AS category_name, p.name AS product_name, p.price AS highest_price
 FROM products p
@@ -92,6 +93,11 @@ WHERE p.price = (
     FROM products p2
     WHERE p2.category_id = p.category_id
 );
+--5. Get Product Reviews 
+SELECT r.rating, r.review_text, u.username
+FROM reviews r ,users u
+WHERE r.product_id = 1;
+
 
 -- 7. Add a new Product
 INSERT INTO products (name, description, price, stock, category_id)
