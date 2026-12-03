@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order History - Transflower Store</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .order-card {
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .badge {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+    <div class="container">
+      <a class="navbar-brand" href="#">Transflower Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="navbarNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="cart.html" class="nav-link">Cart</a></li>
+          <li class="nav-item"><a href="checkout.html" class="nav-link">Checkout</a></li>
+          <li class="nav-item"><a href="orderhistory.html" class="nav-link active">Order History</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Order History Section -->
+  <div class="container mb-5">
+    <h2 class="mb-4 text-center">📦 Order History</h2>
+
+    <div class="card order-card p-4">
+      <div class="table-responsive">
+        <table class="table align-middle table-hover">
+          <thead class="table-primary">
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total Amount</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#ORD-20251031</td>
+              <td>October 31, 2025</td>
+              <td>Wireless Earbuds, Smart Watch</td>
+              <td>₹7,730</td>
+              <td><span class="badge bg-warning text-dark">Processing</span></td>
+              <td><a href="orderprocessing.html" class="btn btn-outline-primary btn-sm">Track</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-20251020</td>
+              <td>October 20, 2025</td>
+              <td>USB-C Cable Pack</td>
+              <td>₹499</td>
+              <td><span class="badge bg-success">Delivered</span></td>
+              <td><a href="#" class="btn btn-outline-secondary btn-sm">View</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-20250915</td>
+              <td>September 15, 2025</td>
+              <td>Bluetooth Speaker</td>
+              <td>₹1,799</td>
+              <td><span class="badge bg-danger">Cancelled</span></td>
+              <td><a href="#" class="btn btn-outline-secondary btn-sm">View</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-20250810</td>
+              <td>August 10, 2025</td>
+              <td>Smart LED Bulb (2 Pack)</td>
+              <td>₹899</td>
+              <td><span class="badge bg-success">Delivered</span></td>
+              <td><a href="#" class="btn btn-outline-secondary btn-sm">View</a></td>
+            </tr>
+            <tr>
+              <td>#ORD-20250705</td>
+              <td>July 5, 2025</td>
+              <td>Power Bank 10000mAh</td>
+              <td>₹1,299</td>
+              <td><span class="badge bg-success">Delivered</span></td>
+              <td><a href="#" class="btn btn-outline-secondary btn-sm">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="text-end mt-3">
+        <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Transflower Store. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

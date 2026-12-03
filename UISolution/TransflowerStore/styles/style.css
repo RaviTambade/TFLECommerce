@@ -1,0 +1,112 @@
+      /* Inline CSS Stylesheet */
+        
+        h1 {
+            text-align: center;
+            color: blue;
+            margin-top: 30px;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+            font-family: Arial, sans-serif;
+            margin-top: 10px;
+        }
+
+        /* Id Selector Examples */
+
+        #p1 {
+            color: green;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+
+        #p2 {
+            color: orange;
+            font-family: 'Tahoma', 'Geneva', sans-serif;
+        }
+
+        #p3 {
+            color: blue;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        /* Id Seclector Example */
+        #p4 {
+            color: purple;
+        }
+
+        /* Element Selector Example */
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Class Selector Example */
+     
+        .container {
+            width: 400px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        .gender-group,
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        select[multiple] {
+            height: 80px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #0078d7;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005fa3;
+        }

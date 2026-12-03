@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Webpage Example</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #2c3e50;
+    }
+
+    .container {
+      background: white;
+      width: 400px;
+      margin: auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    input, select, button {
+      margin: 10px 0;
+      padding: 8px;
+      width: 90%;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    p {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌐 Interactive Webpage</h1>
+
+  <div class="container">
+    <h2>👋 Welcome!</h2>
+    <p>Enter your details below:</p>
+
+    <form id="userForm">
+      <input type="text" id="name" placeholder="Enter your name" required>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <select id="topic">
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+      </select>
+
+      <button type="button" onclick="showMessage()">Submit</button>
+    </form>
+
+    <p id="output"></p>
+  </div>
+
+  <script>
+    function showMessage() {
+      const name = document.getElementById('name').value;
+      const topic = document.getElementById('topic').value;
+      const output = document.getElementById('output');
+
+      if (name.trim() === '') {
+        output.innerHTML = '⚠️ Please enter your name!';
+      } else {
+        output.innerHTML = `🎉 Hello, <b>${name}</b>! You selected <b>${topic}</b>.`;
+      }
+    }
+  </script>
+
+</body>
+</html>

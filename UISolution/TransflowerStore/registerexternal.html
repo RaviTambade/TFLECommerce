@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transflower Portal - Register</title>
+     <link rel="stylesheet" href="style.css">  <!-- External CSS -->
+</head>
+<body>
+
+    <h1>Register</h1>
+
+    <div class="container">
+        <form id="registrationForm">
+            
+            <div class="form-group">
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="birthdate">Birthdate:</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <div class="gender-group">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </div>
+            </div>
+
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="nationality" name="nationality" value="Indian" required>
+                <label for="nationality">Indian</label>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="java">Java</option>
+                    <option value="dotnet">Dotnet</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="skills">Skills:</label>
+                <select id="skills" name="skills" multiple required>
+                    <option value="Presentation">Presentation</option>
+                    <option value="Debugging">Debugging</option>
+                    <option value="Testing">Testing</option>
+                    <option value="Group Discussion">Group Discussion</option>
+                    <option value="Communication">Communication</option>
+                    <option value="Problem Solving">Problem Solving</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Register">
+            </div>
+
+        </form>
+    </div>
+    <p>This form is important for us to understand your needs better.</p>
+    <p id="p1">Thank you for registering!</p>
+    <p id="p2">We appreciate your interest in our courses.</p>
+    <p id="p3">If you have any questions, feel free to contact us.</p>
+    <p id="p4">Our support team is here to help you.</p>
+
+</body>
+</html>

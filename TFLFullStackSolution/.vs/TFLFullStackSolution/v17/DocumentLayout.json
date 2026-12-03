@@ -7,12 +7,8 @@
       "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\src\\components\\app\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\src\\components\\aboutus\\aboutus.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\src\\components\\aboutus\\aboutus.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\src\\components\\catalog\\list\\list.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -21,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\src\\components\\catalog\\details\\details.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\src\\components\\catalog\\details\\details.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|d:\\ravi\\tap\\tap\\tflecommerce\\tflfullstacksolution\\tflfullstacksolution.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{19E6F339-1DE6-4F87-9FEC-83AE651D6C89}|tflfullstacksolution.client\\tflfullstacksolution.client.esproj|solutionrelative:tflfullstacksolution.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,50 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "package.json",
-              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\package.json",
-              "RelativeDocumentMoniker": "tflfullstacksolution.client\\package.json",
-              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\package.json",
-              "RelativeToolTip": "tflfullstacksolution.client\\package.json",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAaAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2024-08-16T10:16:13.444Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Details.jsx",
-              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
-              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
-              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
-              "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAXAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2024-08-16T09:57:53.173Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "List.jsx",
-              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
-              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
-              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
-              "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAANAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2024-08-16T09:54:11.251Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -87,35 +40,48 @@
               "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\App\\App.jsx",
               "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\App\\App.jsx",
               "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\App\\App.jsx",
-              "ViewState": "AQIAABoAAAAAAAAAAAAQwCoAAAAOAAAA",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2024-08-16T09:50:00.543Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "main.jsx",
-              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\main.jsx",
-              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\main.jsx",
-              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\main.jsx",
-              "RelativeToolTip": "tflfullstacksolution.client\\src\\main.jsx",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAPAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
-              "WhenOpened": "2024-08-16T09:49:33.619Z",
+              "WhenOpened": "2024-08-26T01:29:04.139Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "index.html",
-              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\index.html",
-              "RelativeDocumentMoniker": "tflfullstacksolution.client\\index.html",
-              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\index.html",
-              "RelativeToolTip": "tflfullstacksolution.client\\index.html",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2024-08-16T09:25:55.032Z",
+              "Title": "Aboutus.jsx",
+              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Aboutus\\Aboutus.jsx",
+              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\Aboutus\\Aboutus.jsx",
+              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Aboutus\\Aboutus.jsx",
+              "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\Aboutus\\Aboutus.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2024-08-26T01:29:00.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.jsx",
+              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
+              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
+              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
+              "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\Catalog\\Details\\Details.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2024-08-26T01:28:44.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "List.jsx",
+              "DocumentMoniker": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
+              "RelativeDocumentMoniker": "tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
+              "ToolTip": "D:\\Ravi\\TAP\\TAP\\TFLECommerce\\TFLFullStackSolution\\tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
+              "RelativeToolTip": "tflfullstacksolution.client\\src\\Components\\Catalog\\List\\List.jsx",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2024-08-23T09:01:10.067Z",
               "EditorCaption": ""
             }
           ]
