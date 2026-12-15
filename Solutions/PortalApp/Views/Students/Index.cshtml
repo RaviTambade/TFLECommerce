@@ -1,0 +1,11 @@
+
+<h2>List of Students</h2>
+
+@{
+    List<Student>  students= (List<Student>) ViewData[index: "allstudents"];
+
+    foreach(Student s in students)
+    {
+        <p>@s.FirstName  @s.LastName</p>
+    }
+}

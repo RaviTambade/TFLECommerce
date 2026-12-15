@@ -1,0 +1,178 @@
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        .navbar {
+            background: #343a40;
+            color: white;
+            padding: 18px;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 180px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .card h3 {
+            color: #555;
+        }
+
+        .card h1 {
+            color: #007bff;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 30px;
+            background: white;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #007bff;
+            color: white;
+        }
+
+        .status {
+            color: green;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>My Application - Dashboard</h2>
+        <span>Welcome, Admin!</span>
+    </div>
+
+    <div class="container">
+
+        <h2>Dashboard Overview</h2>
+        <p>Welcome to your application dashboard.</p>
+
+        <!-- Summary Cards -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <h1>1250</h1>
+                <p>Registered users</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Products</h3>
+                <h1>350</h1>
+                <p>Available products</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <h1>890</h1>
+                <p>Orders received</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <h1>₹ 5,25,000</h1>
+                <p>Overall sales</p>
+            </div>
+
+        </div>
+
+        <!-- Recent Orders -->
+        <h2>Recent Orders</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Rahul Sharma</td>
+                    <td>Laptop</td>
+                    <td>₹ 55,000</td>
+                    <td class="status">Completed</td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Priya Patil</td>
+                    <td>Mobile</td>
+                    <td>₹ 25,000</td>
+                    <td class="status">Completed</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Amit Kumar</td>
+                    <td>Headphones</td>
+                    <td>₹ 2,500</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>104</td>
+                    <td>Sneha Joshi</td>
+                    <td>Keyboard</td>
+                    <td>₹ 1,500</td>
+                    <td class="status">Completed</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <p>© 2026 My Application. All Rights Reserved.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
