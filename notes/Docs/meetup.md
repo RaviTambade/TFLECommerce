@@ -2,7 +2,7 @@
 
 **Theme: Understand the Customer's Business → Identify the Problem → Design the Solution → Build → Deploy → Collect Feedback**
 
-The meeting with Nikita Bansode provides an opportunity for Transflower to demonstrate a Forward Deployed Engineering approach.
+The meeting with Nikita, Sanika, Shruti, Hrishikesh provides an opportunity for Transflower to demonstrate a Forward Deployed Engineering approach.
 
 An FDE does not simply collect requirements and start coding. An FDE works closely with the customer, understands the actual business workflow, identifies operational challenges, and converts business needs into working software.
 
