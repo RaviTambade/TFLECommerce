@@ -198,7 +198,7 @@ They should participate in customer meetings, listen to business conversations, 
 
 TRANSFLOWER LEARNING PVT. LTD. · FORWARD DEPLOYED ENGINEERING (FDE) · CUSTOMER ENGAGEMENT
 
-**Meeting participants:** Ravi Tambade, Nikita Bansode, Hrishikesh Salunkhe, Sanika Bhor and development team.
+**Meeting participants:** Ravi, Nikita, Hrishikesh,Shruti, Sanika and development team.
 
 **Meeting objective:** Understand the customer's complete e-commerce business workflow, validate application functionality, and identify the engineering work required to deliver a usable business solution.
 
