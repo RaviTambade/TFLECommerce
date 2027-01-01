@@ -1,0 +1,36 @@
+﻿<!-- Razor view-->
+
+@{
+    /* This is standard comment*/
+
+    //C# Code
+    string [] names={"Ravi", "Sameer", "Chetan"};
+    int [] marks={45,76,89,12};
+
+    names[0]="Roshan";
+    marks[2]=99;
+    
+    ViewData["Title"] = "Home Page";
+
+
+    int count=67;
+    count++;
+    if(count <= 100)
+    {
+     Console.WriteLine("count is less than 100");
+    }
+    else
+    {
+     Console.WriteLine("count is greater than 100");
+    }
+
+
+
+        
+}
+ 
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
